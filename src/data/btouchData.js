@@ -221,7 +221,7 @@ export const products = [
     description:
       "SPAR COBOT is an indigenously developed 6-axis collaborative robotic arm built in India for MSMEs, startups, R&D laboratories, educational institutions, and industrial automation—combining easy plug-and-play integration with precision engineering.",
     imageUrl: "/assets/products/spar-cobot.jpg",
-    videoUrl: "/assets/products/spar-cobot-demo.MP4",
+    videoUrl: "/assets/products/spar-cobot-demo.mp4",
     features: [
       "6-Axis Collaborative Robotic Arm — Flexible multi-axis articulation for industrial automation",
       "Fully Customisable & Scalable — Adaptable configurations for MSMEs, R&D labs, and factories",
