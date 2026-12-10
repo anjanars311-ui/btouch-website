@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { MotionConfig, AnimatePresence, motion } from "framer-motion";
-import VideoIntroSplash from "./components/VideoIntroSplash";
 import Navbar from "./components/Navbar";
 import Hero from "./sections/Hero";
 import AboutVision from "./sections/AboutVision";
-import StoryTimeline from "./sections/StoryTimeline";
 import Careers from "./sections/Careers";
 import Contact from "./sections/Contact";
 import Footer from "./components/Footer";
@@ -27,7 +25,6 @@ const pageTransition = {
 };
 
 export default function App() {
-  const [showVideoIntro, setShowVideoIntro] = useState(true);
   const [currentPage, setCurrentPage] = useState("home");
   const [profileModalOpen, setProfileModalOpen] = useState(false);
   const [user, setUser] = useState(() => {
@@ -58,42 +55,10 @@ export default function App() {
   }, [darkMode]);
 
   useEffect(() => {
-    const seoByPage = {
-      home: {
-        title:
-          "BTouch | Bionic Prosthetic Arm, Collaborative Robotics (Cobot) & Custom PCB Engineering",
-        description:
-          "BTouch engineers lightweight myoelectric bionic prosthetic arms (Orin Care, Orin Plus, Orin Prime), prosthetic legs, smart wheelchairs, SPAR COBOT industrial robotic arms, and custom hardware services.",
-      },
-      services: {
-        title:
-          "Engineering Services | Software, CAD, KiCad PCB Design & 3D Printing (₹3.5/g) – BTouch",
-        description:
-          "Custom engineering services by BTouch: Web & IoT software development, 3D CAD modeling, KiCad PCB designing, 3D printing starting from ₹3.5 per gram, product development, and college projects.",
-      },
-      products: {
-        title:
-          "Products | Healthcare Prosthetics, SPAR COBOT Industrial Robots & Educational Kits – BTouch",
-        description:
-          "Explore BTouch Healthcare Products (Prosthetic Arm, Prosthetic Leg, Smart Wheelchair, Surgical & Dental Robots), Industrial Products (SPAR COBOT, Home Automation), and Educational Kits.",
-      },
-    };
-
-    const currentSeo = seoByPage[currentPage] || seoByPage.home;
-    document.title = currentSeo.title;
-
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement("meta");
-      metaDesc.setAttribute("name", "description");
-      document.head.appendChild(metaDesc);
-    }
-    metaDesc.setAttribute("content", currentSeo.description);
+    document.title = "BTouch";
   }, [currentPage]);
 
-  const handleToggleDarkMode = () => {
-    setDarkMode((prev) => !prev);
-  };
+  const handleToggleDarkMode = () => setDarkMode((prev) => !prev);
 
   const handleNavigate = (page, sectionId = null) => {
     if (page === currentPage && page === "home") {
@@ -120,10 +85,6 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      {showVideoIntro && (
-        <VideoIntroSplash onComplete={() => setShowVideoIntro(false)} />
-      )}
-
       <AuthSignInModal
         user={user}
         onSignIn={setUser}
@@ -180,7 +141,6 @@ export default function App() {
                 onScrollToCareers={() => handleNavigate("home", "careers")}
               />
               <AboutVision />
-              <StoryTimeline />
               <Careers user={user} />
               <Contact />
             </motion.main>

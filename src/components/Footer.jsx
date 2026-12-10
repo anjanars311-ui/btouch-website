@@ -11,7 +11,6 @@ export default function Footer({ onNavigate }) {
   return (
     <footer className="border-t border-purple-200/70 bg-white py-12 dark:border-purple-900/40 dark:bg-[#07060B]">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 text-center sm:px-6 md:flex-row md:items-start md:text-left lg:px-8">
-        {/* Logo -> BTouch -> Tagline */}
         <div className="flex flex-col items-center md:items-start">
           <img
             src={siteConfig.logoLight}
@@ -34,7 +33,6 @@ export default function Footer({ onNavigate }) {
           </p>
         </div>
 
-        {/* Quick Links */}
         <div className="flex flex-col items-center md:items-start">
           <p className="text-xs font-bold tracking-widest text-purple-700 uppercase dark:text-purple-400">
             Quick Links
@@ -48,11 +46,11 @@ export default function Footer({ onNavigate }) {
               About
             </a>
             <a
-              href="#story"
-              onClick={(e) => handleLink(e, "home", "story")}
+              href="#services"
+              onClick={(e) => handleLink(e, "services")}
               className="transition hover:text-purple-700 dark:hover:text-purple-300"
             >
-              Our Story
+              Services
             </a>
             <a
               href="#products"
@@ -60,13 +58,6 @@ export default function Footer({ onNavigate }) {
               className="transition hover:text-purple-700 dark:hover:text-purple-300"
             >
               Products
-            </a>
-            <a
-              href="#careers"
-              onClick={(e) => handleLink(e, "home", "careers")}
-              className="transition hover:text-purple-700 dark:hover:text-purple-300"
-            >
-              Career at BTouch
             </a>
             <a
               href="#contact"

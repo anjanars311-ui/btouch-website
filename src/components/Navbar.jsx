@@ -20,7 +20,6 @@ export default function Navbar({
   return (
     <header className="sticky top-0 z-40 border-b border-purple-200/70 bg-white/90 backdrop-blur-md dark:border-purple-900/40 dark:bg-[#07060B]/90">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        {/* Left: Slightly Smaller Logo + BTouch Company Name */}
         <button
           type="button"
           onClick={() => handleNavClick("home")}
@@ -44,8 +43,8 @@ export default function Navbar({
           </span>
         </button>
 
-        {/* Center: Desktop Navigation */}
-        <nav className="hidden flex-1 items-center justify-center gap-6 text-sm font-semibold md:flex">
+        {/* Desktop Navigation */}
+        <nav className="hidden flex-1 items-center justify-center gap-8 text-sm font-semibold md:flex">
           <button
             type="button"
             onClick={() => handleNavClick("home")}
@@ -63,13 +62,6 @@ export default function Navbar({
             className="text-slate-700 transition hover:text-purple-700 dark:text-slate-300 dark:hover:text-purple-300"
           >
             About
-          </button>
-          <button
-            type="button"
-            onClick={() => handleNavClick("home", "story")}
-            className="text-slate-700 transition hover:text-purple-700 dark:text-slate-300 dark:hover:text-purple-300"
-          >
-            Our Story
           </button>
           <button
             type="button"
@@ -95,13 +87,6 @@ export default function Navbar({
           </button>
           <button
             type="button"
-            onClick={() => handleNavClick("home", "careers")}
-            className="text-slate-700 transition hover:text-purple-700 dark:text-slate-300 dark:hover:text-purple-300"
-          >
-            Career at BTouch
-          </button>
-          <button
-            type="button"
             onClick={() => handleNavClick("home", "contact")}
             className="text-slate-700 transition hover:text-purple-700 dark:text-slate-300 dark:hover:text-purple-300"
           >
@@ -109,13 +94,12 @@ export default function Navbar({
           </button>
         </nav>
 
-        {/* Right: Profile/Enquiries + Theme Toggle + Mobile Menu Button */}
         <div className="flex shrink-0 items-center gap-2">
           {onOpenProfile && (
             <button
               type="button"
               onClick={onOpenProfile}
-              className="hidden rounded-full border border-purple-300 bg-purple-50/70 px-3 py-1.5 text-xs font-semibold text-purple-800 transition hover:border-purple-500 hover:bg-purple-100 sm:inline-flex dark:border-purple-800/70 dark:bg-[#160F29] dark:text-purple-200 dark:hover:border-purple-500"
+              className="hidden rounded-full border border-purple-300 bg-purple-50/70 px-3.5 py-1.5 text-xs font-semibold text-purple-800 transition hover:border-purple-500 hover:bg-purple-100 sm:inline-flex dark:border-purple-800/70 dark:bg-[#160F29] dark:text-purple-200 dark:hover:border-purple-500"
             >
               {user ? `Hi, ${user.name}` : "My Enquiries"}
             </button>
@@ -141,7 +125,6 @@ export default function Navbar({
         </div>
       </div>
 
-      {/* Mobile Dropdown Menu */}
       {mobileOpen && (
         <div className="border-t border-purple-200/70 bg-white px-4 py-4 md:hidden dark:border-purple-900/40 dark:bg-[#07060B]">
           <div className="flex flex-col space-y-3 text-sm font-semibold">
@@ -161,13 +144,6 @@ export default function Navbar({
             </button>
             <button
               type="button"
-              onClick={() => handleNavClick("home", "story")}
-              className="py-1 text-left text-slate-800 dark:text-slate-200"
-            >
-              Our Story
-            </button>
-            <button
-              type="button"
               onClick={() => handleNavClick("services")}
               className="py-1 text-left text-slate-800 dark:text-slate-200"
             >
@@ -179,13 +155,6 @@ export default function Navbar({
               className="py-1 text-left text-slate-800 dark:text-slate-200"
             >
               Products
-            </button>
-            <button
-              type="button"
-              onClick={() => handleNavClick("home", "careers")}
-              className="py-1 text-left text-purple-700 dark:text-purple-300"
-            >
-              Career at BTouch
             </button>
             <button
               type="button"

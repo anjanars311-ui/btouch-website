@@ -3,14 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BTouch | Bionic Limbs, Industrial Robots & Engineering Services</title>
+    <title>BTouch</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script>
+      (function () {
+        const img = new Image();
+        img.src = "/favicon.png";
+        img.onload = function () {
+          const size = 128;
+          const canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext("2d");
+          ctx.beginPath();
+          ctx.arc(size / 2, size / 2, size / 2, 0, Math.PI * 2);
+          ctx.closePath();
+          ctx.clip();
+          ctx.drawImage(img, 0, 0, size, size);
+          const link = document.getElementById("btouch-favicon");
+          if (link) link.href = canvas.toDataURL("image/png");
+        };
+      })();
+    </script>
     <meta
       name="description"
-      content="BTouch engineers affordable myoelectric bionic prosthetic arms (Orin Care, Orin Plus, Orin Prime), prosthetic legs, SPAR COBOT industrial robotic arms, smart wheelchairs, and custom embedded software, PCB design, and 3D printing services in India."
+      content="BTouch engineers bionic prosthetic arms, collaborative industrial robotics (SPAR COBOT), AI agents, custom PCB & CAD engineering, IoT software, and STEM labs in India."
     />
     <meta
       name="keywords"
-      content="bionic prosthetic arm India, myoelectric prosthetic hand, prosthetic leg, collaborative robot cobot, industrial robotic arm, smart wheelchair assistive technology, custom PCB design KiCad, 3D printing service India, embedded software development"
+      content="BTouch, bionic prosthetic arm India, collaborative robot cobot, custom PCB design, 3D printing service, IoT software development, AI agents automation, STEM labs"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

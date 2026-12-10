@@ -1,12 +1,11 @@
 export const siteConfig = {
   brandName: "BTouch",
   tagline: "Transforming Lives Through Technology.",
-  googleSheetWebhookUrl: "https://script.google.com/macros/s/AKfycbz7T_SqDCtE2UvPiGEqDNrsyyTVJ4u25AM2DcbKtkq97YgILrUWO0PakYpRI29qzlSy/exec", // <-- Paste your /exec URL here
-  heroBadge: "Bionic Prosthetics • Industrial Robotics • Smart Engineering",
+  googleSheetWebhookUrl:
+    "https://script.google.com/macros/s/AKfycbz7T_SqDCtE2UvPiGEqDNrsyyTVJ4u25AM2DcbKtkq97YgILrUWO0PakYpRI29qzlSy/exec",
   heroTitleLine1: "Building Technology.",
   heroTitleHighlight: "Enabling Possibilities.",
-  companyQuote:
-    "“Where Technology Meets Human Touch”",
+  companyQuote: "“Where Technology Meets Human Touch”",
   logoLight: "/assets/logo/btouch-logo-light.png",
   logoDark: "/assets/logo/btouch-logo-dark.png",
   contact: {
@@ -15,33 +14,35 @@ export const siteConfig = {
     hours: "Mon – Fri: 9:00 AM – 7:00 PM",
   },
 };
+
 export const productCategories = [
   {
     id: "healthcare",
     title: "Healthcare Products",
-    seoTitle: "Bionic Prosthetic Arms, Prosthetic Legs, Smart Wheelchairs & Medical Robotics",
-    tagline: "Myoelectric & Voice-Controlled Bionic Limbs, Rehabilitation Tech & Clinical Robots",
-    description:
-      "Patient-focused bionic prosthetic arms (ORIN series), lower-limb prosthetic legs, kit-based and vehicle-based smart wheelchairs, assistive technology for physical disabilities, and surgical and dental robotic systems.",
-    countLabel: "6 Specialized Systems",
+    shortDescription:
+      "Bionic limbs, powered smart wheelchairs, assistive living tech, and surgical & dental robotics.",
+    countLabel: "5 Products",
   },
   {
     id: "industrial",
     title: "Industrial Products",
-    seoTitle: "SPAR COBOT 6-Axis Collaborative Robotic Arm & Smart Home Automation System",
-    tagline: "6-Axis Collaborative Industrial Robots & Multilingual Smart Home Automation",
-    description:
-      "Customisable 6-axis collaborative robotic arms for MSMEs, R&D labs, and manufacturing alongside computer-vision and multilingual voice-controlled smart home automation systems.",
-    countLabel: "2 Automation Platforms",
+    shortDescription:
+      "6-axis collaborative industrial robotic arms and multilingual vision-enabled home automation.",
+    countLabel: "2 Products",
+  },
+  {
+    id: "software",
+    title: "Software Products",
+    shortDescription:
+      "Cloud CRM platforms and operational workflow software built for growing teams.",
+    countLabel: "1 Platform",
   },
   {
     id: "educational",
     title: "Educational Products",
-    seoTitle: "Educational Robotics Kits, STEM Learning Products & Engineering Lab Hardware",
-    tagline: "Hands-On Robotics Education, STEM Kits & Practical Engineering Platforms",
-    description:
-      "Practical educational robotics products and engineering learning kits designed to help students, educators, and institutions build technical skills through hands-on experimentation.",
-    countLabel: "STEM & Lab Solutions",
+    shortDescription:
+      "Turnkey STEM, robotics, and embedded engineering labs for schools and colleges.",
+    countLabel: "Institutional Labs",
   },
 ];
 
@@ -51,207 +52,180 @@ export const products = [
     id: "prosthetic-arm",
     category: "healthcare",
     title: "Prosthetic Arm",
-    seoTitle: "Prosthetic Arm | Advanced Bionic & Upper Limb Prosthesis Solutions",
     sheetName: "Prosthetic Arm",
-    tagline: "ORIN Intelligent Upper-Limb Bionic Arm with Voice, Flex, Gyroscope & EMG Control",
-    description:
-      "ORIN is an accessible bionic prosthetic arm range developed in India for individuals with upper-limb differences. Available in three configurations—ORIN CARE, ORIN PLUS, and ORIN PRIME—it combines intuitive control methods, adaptable movement, and multi-grip functionality.",
     imageUrl: "/assets/products/prosthetic-arm.jpg",
-    videoUrl: "/assets/products/prosthetic-arm-demo.mp4",
-    features: [
-      "Intuitive multi-modal control across voice, flex, gyroscope, and EMG sensors",
-      "Ergonomic lightweight upper-limb prosthesis built for everyday grip tasks",
-      "Progressive control tiers tailored to beginner, intermediate, and advanced users",
-      "Customizable socket fitment and modular maintenance support",
+    shortDescription:
+      "Lightweight myoelectric upper-limb bionic prosthesis engineered for intuitive multi-grip autonomy across daily tasks—available in ORIN CARE, ORIN PLUS, and ORIN PRIME.",
+    highlights: [
+      "Voice, flex, gyroscope & EMG myoelectric control modes",
+      "Lightweight ergonomic socket built for all-day comfort",
+      "3 progressive tiers: ORIN CARE, PLUS & PRIME",
     ],
     variants: [
       {
         name: "ORIN CARE",
-        description:
-          "Essential Control — Designed for beginner-level users, combining voice and flex-based control with basic movement functionality and selected grip types.",
+        description: "Voice and flex-sensor control with core daily grip patterns.",
       },
       {
         name: "ORIN PLUS",
-        description:
-          "Enhanced Control — Combines voice commands with gyroscope-based control to deliver moderate movement capabilities and improved grip options for intermediate users.",
+        description: "Voice commands combined with gyroscope motion control for versatile tasks.",
       },
       {
         name: "ORIN PRIME",
-        description:
-          "Advanced Control — Integrates voice and EMG-based myoelectric control for highly precise movements and multiple grip types for advanced daily autonomy.",
+        description: "High-precision myoelectric EMG and voice control with multi-grip articulation.",
       },
-    ],
-  },
-  {
-    id: "prosthetic-leg",
-    category: "healthcare",
-    title: "Prosthetic Leg",
-    seoTitle: "Prosthetic Leg | Artificial Limb & Lower Limb Prosthesis Technology",
-    sheetName: "Prosthetic Leg",
-    tagline: "Custom Lower-Limb Artificial Leg Solutions for Everyday Mobility & Independence",
-    description:
-      "An artificial lower-limb prosthesis engineered to support individuals with lower-limb loss or limb differences—combining functional limb design, user-oriented socket comfort, and practical daily movement support.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Functional Limb Design — Engineered to support everyday walking and mobility requirements",
-      "Movement Support — Developed around natural stride balance and individual gait needs",
-      "User-Oriented Fit — Designed with custom socket comfort and all-day usability in mind",
-      "Adaptable Configuration — Accommodates varying user levels and mobility requirements",
-      "Practical Application — Built to support daily activities and greater mobility independence",
     ],
   },
   {
     id: "smart-wheelchair",
     category: "healthcare",
-    subHeading: "Rehabilitation – Assistive Technology",
     title: "Smart Wheelchair",
-    seoTitle: "Smart Wheelchair | Electric & Intelligent Assistive Mobility Technology",
     sheetName: "Assistive Technologies",
-    tagline: "Intelligent Powered Mobility Available in Kit-Based & Vehicle-Based Configurations",
-    description:
-      "Categorized under Rehabilitation – Assistive Technology, the BTouch Smart Wheelchair delivers accessible, intelligent mobility control for individuals with physical mobility challenges—offered as both a retrofit kit and a complete vehicle platform.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Intelligent Control — Smart, accessible control interface for effortless wheelchair operation",
-      "Mobility Assistance — Engineered to support independent indoor and outdoor movement",
-      "Adaptable Configurations — Available in both Kit-Based and Vehicle-Based setups",
-      "Integrated Design — Coordinated mobility hardware, safety sensors, and drive control",
+    imageUrl: "/assets/products/smart-wheelchair.jpg",
+    shortDescription:
+      "Intelligent powered mobility platform engineered for smooth indoor and outdoor navigation, available both as a retrofit conversion kit and a complete motorized vehicle.",
+    highlights: [
+      "Available as a retrofit kit or complete motorized wheelchair",
+      "Smart joystick & accessible assistive control interface",
+      "Integrated obstacle safety sensors and smooth drive control",
     ],
-    subOptions: [
+    variants: [
       {
         name: "Kit-Based Smart Wheelchair",
-        description:
-          "A smart mobility conversion kit designed to integrate intelligent control and powered drive functionality onto a compatible existing wheelchair frame.",
+        description: "Modular drive and smart control retrofit kit for compatible wheelchair frames.",
       },
       {
         name: "Vehicle-Based Smart Wheelchair",
-        description:
-          "An integrated, purpose-built motorized mobility configuration bringing the vehicle platform and intelligent control system together in one dedicated setup.",
+        description: "Complete purpose-built motorized wheelchair with integrated safety sensors.",
       },
     ],
   },
   {
     id: "assistive-technology-disabled",
     category: "healthcare",
-    subHeading: "Rehabilitation – Assistive Technology",
     title: "Assistive Technology for Physically Disabled",
-    seoTitle: "Assistive Technology & Rehabilitation Devices for Physically Disabled",
     sheetName: "Assistive Technologies",
-    tagline: "Adaptive Daily-Living & Accessibility Devices for Physical Independence",
-    description:
-      "Part of our Rehabilitation – Assistive Technology initiative, these smart assistive devices help people with physical disabilities interact with their surroundings and perform everyday activities with greater independence.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Mobility Assistance — Technology designed to support movement and daily physical tasks",
-      "Accessible Interaction — Alternative interfaces to interact with devices and environments",
-      "Adaptive Control — Control methods tailored around different physical abilities",
-      "Everyday Activity Support — Practical assistive solutions for routine daily living",
-      "User-Centred Design — Developed around individual ergonomics, usability, and accessibility",
+    imageUrl: "/assets/products/assistive-tech.jpg",
+    shortDescription:
+      "Adaptive control interfaces and ergonomic daily-living devices tailored to help individuals with physical disabilities interact effortlessly with their surroundings.",
+    highlights: [
+      "Custom switch, gesture, and voice-activated device control",
+      "Ergonomic hardware adapted to individual mobility needs",
+      "Designed for independent home and workplace accessibility",
     ],
   },
   {
     id: "surgical-robot",
     category: "healthcare",
     title: "Surgical Robot",
-    seoTitle: "Surgical Robot | Medical Robotics & Robotic Surgery Systems",
     sheetName: "Surgical Robot",
-    tagline: "Precision Medical Robotics & Controlled Instrument Manipulation Systems",
-    description:
-      "A medical robotics development initiative combining precision robotic mechanisms, controlled instrument positioning, and intelligent operator interfaces for healthcare and surgical applications.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Robotic Mechanism — Articulated robotic system engineered for surgical precision",
-      "Controlled Movement — Smooth, stabilized positioning and fine motion control",
-      "Operator Interface — Ergonomic control interface for intuitive system operation",
-      "Instrument Integration — Modular mounts built to accommodate specialized surgical tools",
-      "Integrated Engineering — Unified mechanical, electronic, and control-system architecture",
+    imageUrl: "/assets/products/surgical-robot.jpg",
+    shortDescription:
+      "Articulated medical robotics platform uniting stabilized instrument positioning, micro-motion control, and an ergonomic clinician console for surgical procedures.",
+    highlights: [
+      "High-precision multi-axis articulated instrument positioning",
+      "Tremor-stabilized micro-motion control architecture",
+      "Ergonomic clinician console with modular tool mounts",
     ],
   },
   {
     id: "dental-robot",
     category: "healthcare",
     title: "Dental Robot",
-    seoTitle: "Dental Robot | Dental Robotics & Chairside Automation Technology",
     sheetName: "Dental Robot",
-    tagline: "Application-Oriented Robotic Positioning & Automation for Dentistry",
-    description:
-      "A dental robotics and automation initiative combining compact robotic mechanisms, controlled positioning, and intelligent operator interfaces for modern clinical dental applications.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Robotic System Design — Compact chairside architecture built around dental workflows",
-      "Controlled Positioning — Accurate, repeatable movement and trajectory guidance",
-      "Operator Interaction — Responsive control interface for clinician operation",
-      "Tool Integration — Engineered to support specialized dental instruments",
-      "Engineering Integration — Seamless blend of mechanical, electronic, and control systems",
+    imageUrl: "/assets/products/dental-robot.jpg",
+    shortDescription:
+      "Compact chairside dental robotics system delivering repeatable trajectory guidance, specialized handpiece integration, and responsive clinician control for modern dental workflows.",
+    highlights: [
+      "Compact chairside footprint built for clinical dental suites",
+      "Repeatable trajectory guidance and stabilized positioning",
+      "Seamless handpiece integration with intuitive operator controls",
     ],
   },
 
   // ================= 2. INDUSTRIAL PRODUCTS =================
   {
-    id: "home-automation",
-    category: "industrial",
-    title: "Home Automation",
-    seoTitle: "Smart Home Automation System | Multilingual Voice & Computer Vision Control",
-    sheetName: "Home Automation",
-    tagline: "Intelligent Home Control with Computer Vision & Multilingual Voice Assistance",
-    description:
-      "BTouch Home Automation combines intelligent device control, computer vision, and multilingual voice assistance (English, Hindi, Tamil, and Malayalam) with customisable room and floor layouts for effortless smart living.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Computer Vision — Integrates vision-based intelligence into smart home automation",
-      "Multilingual Voice Assistance — Voice control in English, Hindi, Tamil, and Malayalam",
-      "Customisable Home Layout — Add, edit, and organise rooms and floors to match your home",
-      "Intelligent User Interface — Centralised, intuitive interface for managing connected devices",
-      "Personalised Configuration — Flexible automation tailored to individual household preferences",
-    ],
-  },
-  {
     id: "industrial-arm-robot",
     category: "industrial",
     title: "Industrial Robot (SPAR COBOT)",
-    seoTitle: "SPAR COBOT | 6-Axis Collaborative Industrial Robotic Arm in India",
     sheetName: "Industrial Arm Robot",
-    tagline: "Smart, Customisable & Cost-Effective 6-Axis Collaborative Robotic Arm",
-    description:
-      "SPAR COBOT is an indigenously developed 6-axis collaborative robotic arm built in India for MSMEs, startups, R&D laboratories, educational institutions, and industrial automation—combining easy plug-and-play integration with precision engineering.",
     imageUrl: "/assets/products/spar-cobot.jpg",
-    videoUrl: "/assets/products/spar-cobot-demo.mp4",
-    features: [
-      "6-Axis Collaborative Robotic Arm — Flexible multi-axis articulation for industrial automation",
-      "Fully Customisable & Scalable — Adaptable configurations for MSMEs, R&D labs, and factories",
-      "Easy Plug-and-Play Integration — Simplified setup with low-maintenance mechanical design",
-      "Precision-Focused & Cost-Effective — High repeatability made accessible for Indian industries",
-      "Indigenous Development — Made in India for pick-and-place, prototyping, and skill training",
+    shortDescription:
+      "Indigenous 6-axis collaborative robotic arm built for MSMEs, manufacturing lines, and R&D labs—delivering plug-and-play deployment, high repeatability, and cost-effective automation.",
+    highlights: [
+      "6-axis articulated collaborative arm for safe workspace sharing",
+      "Plug-and-play integration for pick-and-place, assembly & testing",
+      "Cost-effective Indian engineering for MSMEs & R&D labs",
+    ],
+  },
+  {
+    id: "home-automation",
+    category: "industrial",
+    title: "Home Automation",
+    sheetName: "Home Automation",
+    imageUrl: "/assets/products/home-automation.jpg",
+    shortDescription:
+      "Intelligent building and home automation combining computer vision, custom floor/room mapping, and multilingual voice control in English, Hindi, Tamil, and Malayalam.",
+    highlights: [
+      "Multilingual voice control: English, Hindi, Tamil & Malayalam",
+      "Computer-vision intelligence and automated scene triggers",
+      "Customisable floor-by-floor and room-by-room dashboard",
     ],
   },
 
-  // ================= 3. EDUCATIONAL PRODUCTS =================
+  // ================= 3. SOFTWARE PRODUCTS =================
   {
-    id: "educational-robotics-products",
+    id: "btouch-crm",
+    category: "software",
+    title: "BTouch CRM",
+    sheetName: "Software Products",
+    imageUrl: "/assets/products/btouch-crm.jpg",
+    shortDescription:
+      "Cloud Customer Relationship Management software built to capture leads, automate follow-up pipelines, manage client interactions, and track team sales analytics in real time.",
+    highlights: [
+      "Automated lead capture, deal pipelines & follow-up reminders",
+      "WhatsApp, email & workflow triggers with role-based access",
+      "Real-time team conversion dashboards and custom API sync",
+    ],
+    variants: [
+      {
+        name: "Starter Team CRM",
+        description: "Lead capture, visual deal pipelines, and automated task reminders.",
+      },
+      {
+        name: "Enterprise Custom CRM",
+        description: "Custom workflows, role permissions, WhatsApp/email triggers, and API sync.",
+      },
+    ],
+  },
+
+  // ================= 4. EDUCATIONAL PRODUCTS =================
+  {
+    id: "stem-labs-institutions",
     category: "educational",
-    title: "Educational Robotics & Engineering Products",
-    seoTitle: "Educational Robotics Products | STEM Learning & Engineering Kits",
+    title: "STEM Labs for Institutions",
     sheetName: "Educational Products",
-    tagline: "Learn. Build. Innovate. • Hands-On Robotics & Engineering Learning Kits",
-    description:
-      "BTouch educational robotics products connect engineering theory with practical exploration—empowering students, educators, and institutions with hands-on robotics, automation, and project-based learning platforms.",
-    mediaType: "",
-    mediaUrl: "",
-    features: [
-      "Hands-On Learning — Practical exploration of core electronics, mechanics, and coding concepts",
-      "Robotics Education — Structured learning through real robotics and automation applications",
-      "Technical Skill Development — Build industry-relevant skills in emerging hardware technologies",
-      "Project-Based Learning — Encourages experimentation, prototyping, and practical problem-solving",
-      "Learning for Innovation — Designed for engineering students, STEM labs, and academic institutions",
+    imageUrl: "/assets/products/stem-labs.jpg",
+    shortDescription:
+      "Turnkey STEM, robotics, IoT, and rapid-prototyping lab setups for schools and engineering colleges—complete with modular hardware kits, workstations, and structured lab manuals.",
+    highlights: [
+      "Complete lab setup: robotics, IoT, electronics & 3D prototyping",
+      "Curriculum-aligned lab manuals and hands-on project kits",
+      "Tailored packages for K–12 schools and engineering colleges",
+    ],
+    variants: [
+      {
+        name: "School STEM Innovation Lab",
+        description: "Hands-on robotics, electronics, and coding kits tailored for K–12 schools.",
+      },
+      {
+        name: "College Robotics & IoT Lab",
+        description: "Embedded systems, sensor interfacing, and industrial prototyping lab setup.",
+      },
     ],
   },
 ];
+
 export function getProductSheetName(product) {
   if (!product) return "General Messages";
   if (product.sheetName) return product.sheetName;
@@ -303,139 +277,124 @@ export const aboutPillars = [
   },
 ];
 
-export const storyMilestones = [
-  {
-    id: "the-beginning",
-    stepLabel: "MILESTONE 01 • THE BEGINNING",
-    title: "The Beginning",
-    tagline: "Where the Journey Started",
-    description:
-      "Behind every product is a person, a challenge, and a story worth hearing. BTouch was born from the desire to listen, understand, and create solutions that address real-world needs rather than assumptions. From community interactions to hands-on testing, every step of our journey has been shaped by the people we aim to support.",
-    image: "/assets/story/milestone-01-beginning.jpg",
-    imageAlt: "BTouch prosthetic arm beginning",
-  },
-  {
-    id: "the-challenge",
-    stepLabel: "MILESTONE 02 • THE CHALLENGE",
-    title: "The Challenge",
-    tagline: "A Problem Worth Solving",
-    description:
-      "Millions worldwide live with limb loss, yet most prosthetics remain prohibitively expensive, mechanically rigid, and disconnected from the user's intent. We saw the gap — between what technology could offer and what people actually received. That disparity fueled our mission.",
-    image: "/assets/story/milestone-02-challenge.jpg",
-    imageAlt: "Real-world prosthetic challenges",
-  },
-  {
-    id: "the-journey",
-    stepLabel: "MILESTONE 03 • THE JOURNEY",
-    title: "The Journey",
-    tagline: "Shaped by Experience",
-    description:
-      "Every step forward came through learning, testing, and listening. From early concepts to real-world trials, our journey has been guided by the people who use our solutions and the feedback they generously shared. Each interaction revealed new insights, helping us refine our ideas and create products that are more practical, comfortable, and meaningful in everyday life.",
-    image: "/assets/story/milestone-03-journey.jpg",
-    imageAlt: "BTouch lab development and prototyping",
-  },
-  {
-    id: "the-vision",
-    stepLabel: "MILESTONE 04 • THE VISION",
-    title: "The Vision",
-    tagline: "Empowering Every Ability",
-    description:
-      "We envision a world where physical challenges never limit potential, and accessibility creates opportunities for everyone to thrive. Inclusive. Empowering. Life-Changing. Innovative assistive solutions that promote independence, confidence, and freedom every day.",
-    image: "/assets/story/milestone-04-vision.jpg",
-    imageAlt: "BTouch vision for accessible prosthetics",
-  },
-  {
-    id: "the-impact",
-    stepLabel: "MILESTONE 05 • THE IMPACT",
-    title: "The Impact",
-    tagline: "Changing Lives",
-    description:
-      "Real people. Real transformation. Our prosthetic hands restore not just grip — but confidence, dignity, and the freedom to live fully. From rehabilitation centres to everyday homes, BTouch is making intelligent prosthetics a reality for those who need it most.",
-    image: "/assets/story/milestone-05-impact.jpg",
-    imageAlt: "BTouch impact changing lives",
-  },
-];
-
 export const servicesList = [
   {
     id: "software",
     name: "Software",
-    seoTitle: "Software Development Services",
-    tagline: "Software Development Services • Web, Mobile & Custom Applications",
+    categoryLabel: "Software Engineering",
+    imageUrl: "/assets/services/software.jpg",
+    tagline: "Web Development, IoT Platforms, Mobile Apps & Custom Software",
     description:
-      "End-to-end software development services tailored for startups, enterprises, and connected hardware—delivering scalable web platforms, mobile applications, and custom software systems.",
+      "Full-cycle software engineering delivering responsive websites, scalable cloud web apps, Android/iOS mobile applications, and real-time IoT device telemetry platforms.",
     deliverables: [
-      "Website Development — Fast, responsive, SEO-ready corporate and product websites",
-      "Web Apps — Full-stack portals, SaaS dashboards, and cloud management platforms",
-      "Mobile Apps — Cross-platform Android and iOS applications with clean UI/UX",
-      "Custom Software — Tailored automation tools, APIs, and hardware-integrated software",
+      "Web Development — High-speed corporate websites, web portals, and e-commerce platforms",
+      "IoT & Embedded Software — MQTT/REST device connectivity, edge firmware integration, and live IoT dashboards",
+      "Custom Web & SaaS Applications — Full-stack cloud systems, REST APIs, and database architecture",
+      "Mobile App Development — Cross-platform Android and iOS apps with Bluetooth/Wi-Fi hardware control",
     ],
   },
   {
     id: "cad",
     name: "CAD",
-    seoTitle: "CAD Design Services",
-    tagline: "CAD Design Services • 2D Drafting, 3D Modelling & Mechanical Engineering",
+    categoryLabel: "Mechanical Engineering",
+    imageUrl: "/assets/services/cad.jpg",
+    tagline: "3D Parametric Modelling, 2D Drafting & Mechanical Assemblies",
     description:
-      "Precision CAD design services for mechanical components, robotics assemblies, and commercial product enclosures—engineered for manufacturability, fitment accuracy, and production readiness.",
+      "Precision mechanical CAD design converting concepts and sketches into tolerance-checked 3D solid models, kinematic assemblies, and fabrication-ready 2D blueprints.",
+    showComboBanner: true,
     deliverables: [
-      "2D Drafting — Detailed fabrication drawings, GD&T annotations, and technical blueprints",
-      "3D Modelling — Parametric solid parts, surface modelling, and multi-part assemblies",
-      "Mechanical Design — Kinematic mechanisms, DFM optimization, and production-ready enclosures",
+      "3D Parametric Modelling — SolidWorks & Fusion 360 part modelling, surfacing, and multi-part assemblies",
+      "2D Engineering Drafting — Detailed orthographic drawings, GD&T tolerances, and sheet-metal flat patterns",
+      "DFM Enclosure Design — Snap-fit housings, mounting bosses, and CNC/molding-ready mechanical geometry",
     ],
   },
   {
     id: "pcb-designing",
     name: "PCB Designing",
-    seoTitle: "PCB Design Services",
-    tagline: "PCB Design Services • Circuit Schematics, PCB Layout & KiCad Engineering",
+    categoryLabel: "Electronics Hardware",
+    imageUrl: "/assets/services/pcb.jpg",
+    tagline: "Circuit Schematics, Multi-Layer PCB Layout & KiCad Engineering",
     description:
-      "Professional PCB design services delivering reliable circuit schematics, clean multi-layer board layouts, and fabrication-ready manufacturing files for consumer, industrial, and embedded electronics.",
+      "Custom printed circuit board design taking embedded electronics from component selection and circuit schematics to EMI-conscious layouts and fabrication-ready Gerber files.",
     deliverables: [
-      "Circuit Schematics — Complete electronic schematic capture, component selection, and ERC validation",
-      "PCB Layout — Single, double, and multi-layer board routing optimized for signal and power integrity",
-      "KiCad — Open-source KiCad schematic & PCB workflows, custom footprints, BOM, and Gerber packages",
+      "Circuit Schematics & BOM — Microcontroller, power regulation, and sensor interfacing with verified BOM",
+      "Multi-Layer PCB Layout — High-density routing, impedance control, and thermal ground-plane design",
+      "KiCad Production Packages — Complete Gerber, drill, centroid pick-and-place, and DFM-checked board files",
     ],
   },
   {
     id: "3d-printing",
     name: "3D Printing",
-    seoTitle: "3D Printing Services",
-    tagline: "3D Printing Services • Custom Printing, Rapid Prototyping & Functional Parts",
+    categoryLabel: "Additive Manufacturing",
+    imageUrl: "/assets/services/3d-printing.jpg",
+    tagline: "Custom FDM 3D Printing, Rapid Prototyping & Functional Parts",
     description:
-      "On-demand 3D printing services delivering high-accuracy prototypes, custom enclosures, and durable end-use printed parts across engineering-grade polymers with fast turnaround.",
+      "On-demand 3D printing producing accurate prototypes, custom housings, and durable end-use polymer components directly from your STL or STEP files.",
     priceCallout: "Starts from ₹3.5 per gram",
+    showComboBanner: true,
     deliverables: [
-      "Custom Printing — Tailored part fabrication in PLA, PETG, ABS, ASA, and flexible TPU",
-      "Rapid Prototyping — Fast design-iteration prints for fit-checks, form validation, and testing",
-      "Printed Parts — Functional brackets, enclosures, jigs, and low-volume production batches",
+      "Multi-Material Printing — High-strength parts printed in PLA, PETG, ABS, and flexible TPU",
+      "Rapid Fit & Form Prototypes — Fast turnaround prints to validate mechanical tolerances before tooling",
+      "Low-Volume Batch Parts — Repeatable custom brackets, enclosures, and assembly jigs without mold costs",
     ],
   },
   {
     id: "product-development",
     name: "Product Development",
-    seoTitle: "Product Development Services",
-    tagline: "Product Development Services • Product Design, Industrial Design & Prototyping",
+    categoryLabel: "Hardware & MVP Engineering",
+    imageUrl: "/assets/services/product-dev.jpg",
+    tagline: "Concept-to-Prototype Engineering, Industrial Design & MVP Builds",
     description:
-      "Comprehensive product development services taking hardware and smart devices from initial concept and industrial design through integrated electronics, mechanical engineering, and functional prototyping.",
+      "End-to-end hardware product development uniting industrial ergonomics, embedded electronics, firmware, and physical prototyping to bring smart devices to market.",
     deliverables: [
-      "Product Design — End-to-end system architecture, mechanical integration, and functional engineering",
-      "Industrial Design — Ergonomic form factor development, user-centered aesthetics, and enclosure styling",
-      "Prototyping — Working proof-of-concept builds, MVP hardware validation, and pilot-ready iterations",
+      "System Architecture — Component trade-off analysis, BOM optimization, and engineering roadmap",
+      "Industrial & Ergonomic Design — Human-centered form factors engineered for usability and manufacturability",
+      "Working MVP Prototypes — Functional proof-of-concept builds ready for field testing and pilot runs",
     ],
   },
   {
-    id: "college-projects",
-    name: "College Projects",
-    seoTitle: "Engineering Project Support",
-    tagline: "Engineering Project Support • Final-Year Projects, AI/ML, Robotics & IoT",
+    id: "academics",
+    name: "Academics",
+    categoryLabel: "Mentorship & Training",
+    imageUrl: "/assets/services/academics.jpg",
+    tagline: "Student Project Guidance, Hackathon Support & 1-on-1 Mentoring",
     description:
-      "Structured engineering project support and technical mentorship for students and academic researchers building working prototypes across AI/ML, robotics, IoT, and embedded systems.",
+      "Hands-on technical mentorship helping students and academic teams architect, debug, and build their own projects across robotics, IoT, AI/ML, and embedded systems.",
     deliverables: [
-      "Final-Year Projects — Complete architecture planning, working hardware/software builds, and demo prep",
-      "AI/ML — Computer vision, predictive models, and edge-AI implementations with clean code walkthroughs",
-      "Robotics — Autonomous mobile robots, robotic arms, kinematics, and sensor-driven control builds",
-      "IoT — Connected microcontroller systems, cloud telemetry dashboards, and smart automation prototypes",
+      "Project Development Support — Architecture planning, circuit debugging, and code walkthroughs so students build independently",
+      "Hackathon Mentorship — Rapid ideation, prototype structuring, live troubleshooting, and pitch readiness",
+      "1-on-1 Technical Mentoring — Personalized coaching sessions on embedded hardware, CAD, robotics, and software",
+      "Prototype & Research Reviews — Testing methodology, sensor calibration guidance, and technical documentation feedback",
+    ],
+  },
+  {
+    id: "ai-agents",
+    name: "AI Agents",
+    categoryLabel: "Intelligent Automation",
+    imageUrl: "/assets/services/ai-agents.jpg",
+    tagline: "AI Voice Calling Agents, Workflow Automation & Business Assistants",
+    description:
+      "Autonomous AI agents that automate customer calls, lead qualification, internal operations, and business management workflows—connected directly to your existing tools.",
+    deliverables: [
+      "AI Voice & Calling Agents — Automated inbound and outbound phone agents for scheduling, follow-ups, and support",
+      "Business Workflow Automation — Multi-step AI pipelines syncing CRM, WhatsApp, email, and spreadsheets",
+      "Custom Knowledge Copilots — Internal AI assistants trained on your company SOPs, catalogs, and documents",
+      "Lead Routing & Support Agents — 24/7 conversational agents that qualify enquiries and update records automatically",
+    ],
+  },
+  {
+    id: "marketing",
+    name: "Marketing",
+    categoryLabel: "Digital Growth",
+    imageUrl: "/assets/services/marketing.jpg",
+    tagline: "Search Engine Optimization (SEO), Paid Ads & Brand Growth",
+    description:
+      "Data-driven digital marketing engineered to expand organic search visibility, generate qualified leads, and position technology and B2B brands clearly in competitive markets.",
+    deliverables: [
+      "Search Engine Optimization (SEO) — Technical site audits, keyword strategy, on-page structure, and organic ranking growth",
+      "Performance Ads (Google & Meta) — High-intent search and social campaigns optimized for measurable lead generation",
+      "Product & B2B Positioning — Conversion-focused landing page messaging and go-to-market launch campaigns",
+      "Content & Analytics Strategy — Structured technical content calendars and transparent conversion tracking",
     ],
   },
 ];
