@@ -52,28 +52,15 @@ export const products = [
     id: "prosthetic-arm",
     category: "healthcare",
     title: "Prosthetic Arm",
-    sheetName: "Prosthetic Arm",
-    imageUrl: "/assets/products/prosthetic-arm.jpg",
+    imageUrl: "/assets/products/prosthetic-arm.jpg", // Keep your existing image path
     shortDescription:
-      "Lightweight myoelectric upper-limb bionic prosthesis engineered for intuitive multi-grip autonomy across daily tasks—available in ORIN CARE, ORIN PLUS, and ORIN PRIME.",
+      "Affordable, custom-fit 3D-printed bionic prosthetic arm engineered for upper-limb amputees, combining multi-grip dexterity, intuitive controls, and lightweight all-day comfort.",
     highlights: [
-      "Voice, flex, gyroscope & EMG myoelectric control modes",
-      "Lightweight ergonomic socket built for all-day comfort",
-      "3 progressive tiers: ORIN CARE, PLUS & PRIME",
-    ],
-    variants: [
-      {
-        name: "ORIN CARE",
-        description: "Voice and flex-sensor control with core daily grip patterns.",
-      },
-      {
-        name: "ORIN PLUS",
-        description: "Voice commands combined with gyroscope motion control for versatile tasks.",
-      },
-      {
-        name: "ORIN PRIME",
-        description: "High-precision myoelectric EMG and voice control with multi-grip articulation.",
-      },
+      "Multi-Grip Bionic Hand — Precision string-actuated fingers for secure everyday grasping",
+      "Custom-Fit Residual-Limb Socket — Lightweight, ergonomic 3D-printed structure for all-day wear",
+      "Dual-Mode Intuitive Control — Seamless myoelectric/tactile actuation and offline voice commands",
+      "Smart Health Telemetry — Built-in heart rate, SpO₂ monitoring, and responsive haptic feedback",
+      "Modular Battery System — Quick-access rechargeable power pack built for daily mobility",
     ],
   },
   {

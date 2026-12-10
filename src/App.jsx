@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { MotionConfig, AnimatePresence, motion } from "framer-motion";
 import Navbar from "./components/Navbar";
+import BackgroundVideo from "./components/BackgroundVideo";
 import Hero from "./sections/Hero";
 import AboutVision from "./sections/AboutVision";
 import Careers from "./sections/Careers";
@@ -85,6 +86,9 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
+      {/* Full-Site Fixed Background Video */}
+      <BackgroundVideo src="/assets/bg-video.mp4" />
+
       <AuthSignInModal
         user={user}
         onSignIn={setUser}
@@ -93,7 +97,7 @@ export default function App() {
         onCloseProfile={() => setProfileModalOpen(false)}
       />
 
-      <div className="min-h-screen bg-white text-slate-950 transition-colors duration-300 dark:bg-[#07060B] dark:text-slate-50">
+      <div className="relative z-10 min-h-screen bg-transparent text-slate-950 transition-colors duration-300 dark:text-slate-50">
         <Navbar
           currentPage={currentPage}
           onNavigate={handleNavigate}

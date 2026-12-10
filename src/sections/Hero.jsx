@@ -34,7 +34,6 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
         ease: "power3.out",
       });
 
-      // Scroll-driven brightness & ambient lavender shadow animation on the Hero Logo
       gsap.fromTo(
         logoStageRef.current,
         {
@@ -62,29 +61,29 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
   return (
     <section ref={heroRef} className="relative overflow-hidden pb-16 sm:pb-24">
       {/* Hero Banner with Interactive Cursor Wave Grid */}
-      <div className="relative w-full overflow-hidden bg-gradient-to-br from-purple-100/90 via-purple-50/75 to-white dark:from-[#180E2B] dark:via-[#100A1E] dark:to-[#07060B]">
+      <div className="relative w-full overflow-hidden bg-transparent">
         <InteractiveWaveGrid />
 
         <div className="pointer-events-none absolute top-1/2 -right-24 h-[340px] w-[340px] -translate-y-1/2 rounded-full bg-purple-400/20 blur-3xl sm:h-[420px] sm:w-[420px] dark:bg-purple-600/20" />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
-            <div className="lg:col-span-7">
+            <div className="text-center lg:col-span-7 lg:text-left">
               <h1
                 className="hero-stagger text-3xl font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[48px] dark:text-white"
                 style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", lineHeight: 1.12 }}
               >
                 {siteConfig.heroTitleLine1}{" "}
-                <span className="bg-gradient-to-r from-purple-800 via-violet-700 to-purple-600 bg-clip-text text-transparent dark:from-purple-200 dark:via-violet-200 dark:to-purple-400">
+                <span className="bg-gradient-to-r from-purple-800 via-violet-700 to-purple-600 bg-clip-text text-transparent dark:from-purple-200 dark:via-fuchsia-200 dark:to-purple-300">
                   {siteConfig.heroTitleHighlight}
                 </span>
               </h1>
 
-              <blockquote className="hero-stagger mt-4 max-w-xl border-l-2 border-purple-600 pl-4 text-sm font-medium italic leading-relaxed text-slate-800 sm:text-base dark:border-purple-400 dark:text-purple-100">
+              <blockquote className="hero-stagger mx-auto mt-4 max-w-xl border-l-2 border-purple-600 pl-4 text-left text-sm font-medium italic leading-relaxed text-slate-800 sm:text-base lg:mx-0 dark:border-purple-300 dark:text-purple-100">
                 {siteConfig.companyQuote}
               </blockquote>
 
-              <div className="hero-stagger mt-7 flex flex-wrap items-center gap-3.5">
+              <div className="hero-stagger mt-7 flex flex-wrap items-center justify-center gap-3.5 lg:justify-start">
                 <button
                   type="button"
                   onClick={() => onOpenPage("products")}
@@ -97,14 +96,14 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
                 <button
                   type="button"
                   onClick={onScrollToCareers}
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-purple-400/80 bg-white/85 px-6 py-3 text-sm font-semibold text-purple-950 backdrop-blur-xs transition hover:border-purple-700 hover:bg-white dark:border-purple-600/70 dark:bg-purple-950/60 dark:text-purple-100 dark:hover:border-purple-400"
+                  className="liquid-mirror inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-slate-950 transition hover:scale-[1.02] dark:text-purple-100"
                 >
                   Career at BTouch
                 </button>
               </div>
             </div>
 
-            {/* GSAP Scroll-Animated Logo Stage (Brightness + Shadow Depth) */}
+            {/* GSAP Scroll-Animated Logo Stage */}
             <div className="relative flex items-center justify-center lg:col-span-5 lg:justify-end">
               <div
                 ref={logoStageRef}
@@ -129,10 +128,10 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
       {/* Primary Interactive Gateway: Services & Products */}
       <div className="mx-auto mt-10 max-w-7xl px-4 sm:mt-12 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-xs font-extrabold tracking-[0.2em] text-purple-700 uppercase dark:text-purple-300">
+          <p className="text-xs font-extrabold tracking-[0.2em] text-purple-700 uppercase dark:text-purple-200">
             Explore BTouch Ecosystem
           </p>
-          <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+          <span className="text-xs font-medium text-slate-700 dark:text-purple-100/80">
             Select a division to dive in
           </span>
         </div>
@@ -165,13 +164,13 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
                 >
                   Services
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-300">
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base dark:text-slate-200">
                   End-to-end hardware, software, AI automation, digital growth, and academic
                   mentorship built for startups, enterprises, and institutions.
                 </p>
               </div>
 
-              <div className="mt-7 flex flex-wrap gap-2 border-t border-purple-100 pt-5 dark:border-purple-900/40">
+              <div className="mt-7 flex flex-wrap gap-2 border-t border-purple-200/60 pt-5 dark:border-purple-800/40">
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-purple-200/70 bg-purple-50/80 px-3 py-1.5 text-xs font-semibold text-purple-900 dark:border-purple-800/60 dark:bg-purple-950/50 dark:text-purple-200">
                   <Code2 className="h-3.5 w-3.5" /> Software & IoT
                 </span>
@@ -188,7 +187,7 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
             </div>
           </BorderGlow>
 
-          {/* PRODUCTS CARD (Unified Lavender Theme) */}
+          {/* PRODUCTS CARD */}
           <BorderGlow
             onClick={() => onOpenPage("products")}
             className="group min-h-[270px] transition-transform duration-300 hover:-translate-y-1.5"
@@ -215,13 +214,13 @@ export default function Hero({ onOpenPage, onScrollToCareers }) {
                 >
                   Products
                 </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base dark:text-slate-300">
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-700 sm:text-base dark:text-slate-200">
                   Proprietary bionic prosthetics, collaborative industrial robotics, enterprise CRM
                   platforms, and institutional STEM labs.
                 </p>
               </div>
 
-              <div className="mt-7 flex flex-wrap gap-2 border-t border-purple-100 pt-5 dark:border-purple-900/40">
+              <div className="mt-7 flex flex-wrap gap-2 border-t border-purple-200/60 pt-5 dark:border-purple-800/40">
                 <span className="inline-flex items-center gap-1.5 rounded-lg border border-purple-200/70 bg-purple-50/80 px-3 py-1.5 text-xs font-semibold text-purple-900 dark:border-purple-800/60 dark:bg-purple-950/50 dark:text-purple-200">
                   <HeartPulse className="h-3.5 w-3.5" /> Healthcare
                 </span>

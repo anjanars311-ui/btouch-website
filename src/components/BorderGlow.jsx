@@ -186,13 +186,12 @@ const BorderGlow = ({
       style={{
         height: '100%',
         cursor: onClick ? 'pointer' : undefined,
-        border: lightSurface ? '1px solid rgba(168, 85, 247, 0.22)' : undefined,
-        '--card-bg': resolvedBg,
+        '--card-bg': lightSurface ? 'rgba(255, 255, 255, 0.68)' : 'rgba(18, 12, 34, 0.66)',
         '--edge-sensitivity': edgeSensitivity,
         '--border-radius': `${borderRadius}px`,
         '--glow-padding': `${glowRadius}px`,
         '--cone-spread': coneSpread,
-        '--fill-opacity': lightSurface ? 0.45 : fillOpacity,
+        '--fill-opacity': lightSurface ? 0.35 : fillOpacity,
         ...glowVars,
         ...buildGradientVars(colors),
       }}

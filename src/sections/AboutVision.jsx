@@ -10,11 +10,11 @@ export default function AboutVision() {
   return (
     <section
       id="about"
-      className="border-t border-purple-200/70 bg-purple-50/30 py-20 sm:py-24 dark:border-purple-900/30 dark:bg-[#070510]"
+      className="border-t border-purple-300/25 bg-transparent py-20 sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl">
-          <p className="text-xs font-bold tracking-[0.2em] text-purple-600 uppercase dark:text-purple-400">
+          <p className="text-xs font-bold tracking-[0.2em] text-purple-700 uppercase dark:text-purple-300">
             {aboutSectionContent.eyebrow}
           </p>
           <h2
@@ -23,7 +23,7 @@ export default function AboutVision() {
           >
             {aboutSectionContent.heading}
           </h2>
-          <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-lg dark:text-slate-300">
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-700 sm:text-lg dark:text-purple-100/90">
             {aboutSectionContent.subtitle}
           </p>
         </div>
@@ -40,23 +40,21 @@ export default function AboutVision() {
               <div
                 key={pillar.title}
                 onMouseEnter={() => setHoveredIndex(index)}
-                className={`rounded-3xl border p-7 transition-all duration-300 sm:p-8 ${
-                  isHighlighted
-                    ? "border-purple-500 bg-white shadow-xl shadow-purple-600/15 dark:border-[#9333EA] dark:bg-[#0B0D17] dark:shadow-purple-900/30"
-                    : "border-purple-200/80 bg-white/80 dark:border-slate-800/90 dark:bg-[#090B14]"
+                className={`liquid-mirror rounded-3xl p-7 transition-all duration-300 sm:p-8 ${
+                  isHighlighted ? "-translate-y-1 ring-2 ring-purple-400/70" : ""
                 }`}
               >
                 <div
                   className={`flex h-12 w-12 items-center justify-center rounded-2xl transition-colors duration-300 ${
                     isHighlighted
-                      ? "bg-[#9333EA] text-white"
-                      : "bg-purple-100 text-purple-600 dark:bg-[#1E1633] dark:text-[#A855F7]"
+                      ? "bg-purple-700 text-white dark:bg-[#9333EA]"
+                      : "bg-purple-100/90 text-purple-700 dark:bg-[#1E1633] dark:text-[#C084FC]"
                   }`}
                 >
                   <Icon className="h-5 w-5" />
                 </div>
 
-                <p className="mt-6 text-[11px] font-extrabold tracking-[0.16em] text-emerald-600 uppercase dark:text-[#34D399]">
+                <p className="mt-6 text-[11px] font-extrabold tracking-[0.16em] text-purple-700 uppercase dark:text-purple-300">
                   {pillar.eyebrow}
                 </p>
 
@@ -67,7 +65,7 @@ export default function AboutVision() {
                   {pillar.title}
                 </h3>
 
-                <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-200">
                   {pillar.description}
                 </p>
               </div>
